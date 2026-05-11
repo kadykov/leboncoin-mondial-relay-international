@@ -6,6 +6,7 @@
 // @match        https://www.leboncoin.fr/*
 // @grant        none
 // @run-at       document-start
+// @author       Aleksandr Kadykov <https://www.kadykov.com>
 // ==/UserScript==
 
 /*
